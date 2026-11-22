@@ -40,15 +40,15 @@ export const HomePage: React.FC = () => {
             <div className="card-icone android">
               <Smartphone size={32} />
             </div>
-            <div className="card-tag">Android / Kotlin & Jetpack Compose</div>
+            <div className="card-tag">Android Nativo & Web (Multiplataforma / iOS)</div>
             <h3>Garagem App</h3>
             <p>
-              Um assistente completo para veículos. Monitoramento detalhado de manutenções preventivas, controle de abastecimentos, consumo médio e alertas de revisões.
+              Gestão automotiva completa, telemetria de consumo, controle de manutenções e mecânico inteligente. Agora com versão <strong>Web Multiplataforma</strong> para atender usuários de <strong>iPhone (iOS)</strong>, tablets e computadores diretamente pelo navegador!
             </p>
             <ul className="recursos-lista">
-              <li><Check size={16} /> Gestão de múltiplos veículos</li>
-              <li><Check size={16} /> Histórico e alertas de manutenção</li>
-              <li><Check size={16} /> Calculadora e métricas de abastecimento</li>
+              <li><Check size={16} /> Acesso Web Multiplataforma (iPhone / iOS & Desktop)</li>
+              <li><Check size={16} /> Gestão de múltiplos veículos e despesas</li>
+              <li><Check size={16} /> Histórico de manutenções e mecânico Gemini IA</li>
             </ul>
             <div className="card-footer">
               <Link to="/garagem" className="btn-link">

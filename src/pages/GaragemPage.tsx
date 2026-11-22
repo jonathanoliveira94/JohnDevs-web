@@ -570,14 +570,74 @@ export const GaragemPage: React.FC = () => {
   return (
     <>
       <header className="pagina-cabecalho">
-        <div className="badge-categoria" style={{ background: 'rgba(225, 29, 72, 0.15)', color: Crimson500, borderColor: 'rgba(225, 29, 72, 0.35)' }}>
-          <Smartphone size={16} /> GaragemApp v2.0 • Jetpack Compose & Material 3
+        <div style={{ display: 'flex', gap: '8px', justifyContent: 'center', flexWrap: 'wrap', marginBottom: '10px' }}>
+          <div className="badge-categoria" style={{ background: 'rgba(225, 29, 72, 0.15)', color: Crimson500, borderColor: 'rgba(225, 29, 72, 0.35)', margin: 0 }}>
+            <Smartphone size={16} /> GaragemApp v2.0 • Android Nativo (Kotlin & Jetpack Compose)
+          </div>
+          <div className="badge-categoria" style={{ background: 'rgba(14, 165, 233, 0.15)', color: Sky400, borderColor: 'rgba(14, 165, 233, 0.35)', margin: 0 }}>
+            <Sparkles size={16} /> Novo: Garagem Web Edition (iPhone / iOS & Desktop)
+          </div>
         </div>
         <h1>Garagem App</h1>
-        <p>Acelerando a gestão automotiva com a nova identidade visual Zinc/Crimson, arquitetura reativa MVVM, banco Room v14 e inteligência artificial via Google Gemini.</p>
+        <p>Acelerando a gestão automotiva com a nova identidade visual Zinc/Crimson, arquitetura reativa MVVM, mecânico inteligente via Google Gemini e agora <strong>versão Web com acesso multiplataforma</strong> para contemplar usuários de <strong>iPhone (iOS)</strong>!</p>
       </header>
 
       <main className="conteudo-container">
+        {/* Banner Destaque da Versão Web para iPhone / iOS */}
+        <section style={{
+          background: 'linear-gradient(135deg, rgba(14, 165, 233, 0.15) 0%, rgba(225, 29, 72, 0.12) 50%, #101014 100%)',
+          border: '1px solid rgba(14, 165, 233, 0.35)',
+          borderRadius: 'var(--radius)',
+          padding: '24px',
+          marginBottom: '40px',
+          display: 'grid',
+          gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))',
+          gap: '20px',
+          alignItems: 'center'
+        }}>
+          <div>
+            <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', background: 'rgba(14, 165, 233, 0.2)', border: '1px solid rgba(14, 165, 233, 0.4)', padding: '4px 10px', borderRadius: '999px', fontSize: '0.78rem', color: Sky400, fontWeight: 700, marginBottom: '12px' }}>
+              <Sparkles size={14} /> NOVIDADE: GARAGEM APP WEB MULTIPLATAFORMA
+            </div>
+            <h3 style={{ fontSize: '1.4rem', color: '#fff', marginBottom: '10px' }}>
+              Agora no iPhone (iOS), iPad e Computador!
+            </h3>
+            <p style={{ color: 'var(--texto-suave)', fontSize: '0.96rem', lineHeight: 1.6, margin: 0 }}>
+              Como o GaragemApp ainda não possui compilação nativa para iOS na App Store, desenvolvemos a versão <strong>Garagem App Web</strong> (React 19 + Tailwind CSS + Firebase). Essa edição multiplataforma foi criada especialmente para que donos de <strong>iPhone</strong> possam acessar o cockpit completo, cadastrar veículos, acompanhar consumo e consultar o Mecânico IA diretamente do navegador Safari ou Chrome, sem instalar nada!
+            </p>
+          </div>
+
+          <div style={{
+            background: Zinc950,
+            border: `1px solid ${Zinc800}`,
+            borderRadius: '16px',
+            padding: '18px',
+            display: 'flex',
+            flexDirection: 'column',
+            gap: '10px'
+          }}>
+            <div style={{ fontSize: '0.8rem', fontWeight: 800, color: Sky400, textTransform: 'uppercase', letterSpacing: '0.8px' }}>
+              Vantagens da Edição Web:
+            </div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '0.86rem', color: Zinc200 }}>
+              <CheckCircle2 size={16} color={Emerald400} />
+              <span><strong>100% Funcional no iPhone:</strong> Otimizado para Safari iOS & PWA</span>
+            </div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '0.86rem', color: Zinc200 }}>
+              <CheckCircle2 size={16} color={Emerald400} />
+              <span><strong>Mesma Base de Dados:</strong> Sincronização em tempo real via Firestore</span>
+            </div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '0.86rem', color: Zinc200 }}>
+              <CheckCircle2 size={16} color={Emerald400} />
+              <span><strong>Mecânico IA Integrado:</strong> Gemini 2.5 Flash direto na web</span>
+            </div>
+            <div style={{ display: 'flex', alignItems: 'center', gap: '10px', fontSize: '0.86rem', color: Zinc200 }}>
+              <CheckCircle2 size={16} color={Emerald400} />
+              <span><strong>Design Responsivo:</strong> Sidebar para desktop e Bottom Nav mobile</span>
+            </div>
+          </div>
+        </section>
+
         {/* Destaque da Reformulação */}
         <section style={{
           display: 'grid',
