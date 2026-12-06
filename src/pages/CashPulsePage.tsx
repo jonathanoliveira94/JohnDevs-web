@@ -151,8 +151,10 @@ export const CashPulsePage: React.FC = () => {
 
   return (
     <>
-      <header className="cabecalho-pagina">
-        <span className="sub-rotulo">WEB APP & FINANÇAS PESSOAIS</span>
+      <header className="pagina-cabecalho">
+        <div className="badge-categoria">
+          <Wallet size={16} /> Web App • Finanças Pessoais
+        </div>
         <h1>
           Cash<span style={{ color: '#10b981' }}>Pulse</span>
         </h1>
