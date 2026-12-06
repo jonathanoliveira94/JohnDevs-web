@@ -11,7 +11,7 @@ export const SobrePage: React.FC = () => {
         <h1>
           Sobre <span>Jonathan Oliveira</span>
         </h1>
-        <p>Criador do estúdio John Dev's, construindo soluções e explorando novas fronteiras com IAs.</p>
+        <p>Criador do estúdio JohnDev, construindo soluções e explorando novas fronteiras com IAs.</p>
       </header>
 
       <main className="conteudo-container">
@@ -27,7 +27,7 @@ export const SobrePage: React.FC = () => {
         }}>
           <div style={{ textAlign: 'center' }}>
             <img
-              src="/assets/john-persona.jfif"
+              src="/assets/logo-johndevs.jfif"
               alt="Jonathan Oliveira"
               style={{
                 width: '100%',

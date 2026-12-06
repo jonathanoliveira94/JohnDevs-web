@@ -7,7 +7,7 @@ export const HomePage: React.FC = () => {
     <main>
       <section className="hero">
         <div className="logo-wrapper">
-          <img className="logo" src="/assets/john-persona.jfif" alt="John Dev's Avatar" />
+          <img className="logo" src="/assets/logo-johndevs.jfif" alt="JohnDev Avatar" />
         </div>
         <div className="tag-badge">
           <Sparkles size={16} /> Desenvolvimento com Inteligência Artificial
@@ -16,7 +16,7 @@ export const HomePage: React.FC = () => {
           Construindo Soluções Modernas para <span>Mobile & Desktop</span>
         </h1>
         <p className="subtitulo">
-          Bem-vindo ao laboratório de projetos do <strong>John Dev's</strong>. Explore meus aplicativos, conheça a arquitetura por trás de cada tela e experimente as demonstrações interativas direto no seu navegador.
+          Bem-vindo ao laboratório de projetos do <strong>JohnDev</strong>. Explore meus aplicativos, conheça a arquitetura por trás de cada tela e experimente as demonstrações interativas direto no seu navegador.
         </p>
         <div className="hero-actions">
           <a href="#projetos" className="btn btn-primario">

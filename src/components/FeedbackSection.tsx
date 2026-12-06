@@ -158,7 +158,7 @@ export const FeedbackSection: React.FC<FeedbackSectionProps> = ({
           'Accept': 'application/json'
         },
         body: JSON.stringify({
-          _subject: `🚗 [John Dev's] Novo comentário sobre o ${appName}!`,
+          _subject: `🚗 [JohnDev] Novo comentário sobre o ${appName}!`,
           _template: 'table',
           _captcha: 'false',
           Nome: nome.trim(),

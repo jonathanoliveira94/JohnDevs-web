@@ -10,8 +10,8 @@ export const Navbar: React.FC = () => {
   return (
     <header className="navbar">
       <Link to="/" className="marca" onClick={fecharMenu}>
-        <img src="/assets/logo-johndevs.jfif" alt="Logo John Dev's" />
-        <span>John Dev's</span>
+        <img src="/assets/logo-johndevs.jfif" alt="Logo JohnDev" />
+        <span>JohnDev</span>
       </Link>
 
       {/* Botão Hambúrguer Mobile */}
