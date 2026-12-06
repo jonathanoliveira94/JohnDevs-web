@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { NavLink, Link } from 'react-router-dom';
-import { Home, Smartphone, Monitor, User, Menu, X } from 'lucide-react';
+import { Home, Smartphone, Monitor, Wallet, User, Menu, X } from 'lucide-react';
 
 export const Navbar: React.FC = () => {
   const [menuAberto, setMenuAberto] = useState(false);
@@ -33,6 +33,9 @@ export const Navbar: React.FC = () => {
         </NavLink>
         <NavLink to="/corepulse" className={({ isActive }) => (isActive ? 'ativo' : '')} onClick={fecharMenu}>
           <Monitor size={18} /> CorePulse
+        </NavLink>
+        <NavLink to="/cashpulse" className={({ isActive }) => (isActive ? 'ativo' : '')} onClick={fecharMenu}>
+          <Wallet size={18} /> CashPulse
         </NavLink>
         <NavLink to="/sobre" className={({ isActive }) => (isActive ? 'ativo' : '')} onClick={fecharMenu}>
           <User size={18} /> Sobre Mim

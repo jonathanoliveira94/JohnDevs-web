@@ -20,7 +20,7 @@ interface Comentario {
 }
 
 interface FeedbackSectionProps {
-  appId: 'garagem' | 'corepulse';
+  appId: 'garagem' | 'corepulse' | 'cashpulse';
   appName: string;
   corTema?: string;
 }

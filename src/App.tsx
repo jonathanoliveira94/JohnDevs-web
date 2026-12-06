@@ -6,6 +6,7 @@ import { HomePage } from './pages/HomePage';
 import { SobrePage } from './pages/SobrePage';
 import { CorePulsePage } from './pages/CorePulsePage';
 import { GaragemPage } from './pages/GaragemPage';
+import { CashPulsePage } from './pages/CashPulsePage';
 
 export const App: React.FC = () => {
   return (
@@ -17,6 +18,7 @@ export const App: React.FC = () => {
           <Route path="/sobre" element={<SobrePage />} />
           <Route path="/corepulse" element={<CorePulsePage />} />
           <Route path="/garagem" element={<GaragemPage />} />
+          <Route path="/cashpulse" element={<CashPulsePage />} />
         </Routes>
       </div>
       <Footer />

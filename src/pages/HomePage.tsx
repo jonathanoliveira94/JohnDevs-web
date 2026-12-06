@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Sparkles, Shapes, UserCheck, Check, ArrowRight, Smartphone, Monitor } from 'lucide-react';
+import { Sparkles, Shapes, UserCheck, Check, ArrowRight, Smartphone, Monitor, Wallet } from 'lucide-react';
 
 export const HomePage: React.FC = () => {
   return (
@@ -75,6 +75,28 @@ export const HomePage: React.FC = () => {
             <div className="card-footer">
               <Link to="/corepulse" className="btn-link">
                 Conhecer o App & Testar Demo <ArrowRight size={16} />
+              </Link>
+            </div>
+          </article>
+
+          {/* Card CashPulse */}
+          <article className="card-projeto">
+            <div className="card-icone" style={{ background: 'rgba(16, 185, 129, 0.12)', color: '#10b981', border: '1px solid rgba(16, 185, 129, 0.28)' }}>
+              <Wallet size={32} />
+            </div>
+            <div className="card-tag">Web Responsivo • Next.js & Firebase</div>
+            <h3>CashPulse</h3>
+            <p>
+              Controle financeiro pessoal com foco em <strong>cartões de crédito com rateio por pessoa</strong>, contas fixas/seguros e dashboard mensal sincronizado na nuvem.
+            </p>
+            <ul className="recursos-lista">
+              <li><Check size={16} /> Rateio automático de faturas por pessoa</li>
+              <li><Check size={16} /> Contas fixas e seguros com status Pago/Pendente</li>
+              <li><Check size={16} /> Dashboard mensal com gráficos e projeção</li>
+            </ul>
+            <div className="card-footer">
+              <Link to="/cashpulse" className="btn-link">
+                Conhecer o App & Acessar <ArrowRight size={16} />
               </Link>
             </div>
           </article>
